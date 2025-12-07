@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Spiritual Reboot Protocol</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* মূল ডিজাইন স্টাইল (CSS) */
+        :root {
+            --primary-color: #2c3e50; /* গাঢ় স্লেট */
+            --alert-color: #c0392b; /* ইমার্জেন্সি লাল কালার */
+            --action-color: #27ae60; /* অ্যাকশন গ্রিন */
+            --accent-color: #009688; /* টিল */
+            --bg-color: #fdfdfd;
+            --light-gray: #ecf0f1;
+        }
+
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            line-height: 1.6;
+            color: var(--primary-color);
+            background-color: #eef2f3;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--bg-color);
+            padding: 40px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            border-radius: 8px;
+            border-top: 5px solid var(--alert-color); /* ইমার্জেন্সি লাল বর্ডার */
+        }
+
+        /* হেডার সেকশন */
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--light-gray);
+            padding-bottom: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.2em;
+            color: var(--primary-color);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .icon-spin {
+            display: inline-block;
+            color: var(--alert-color);
+        }
+
+        header h2 {
+            margin: 5px 0;
+            font-size: 1.1em;
+            font-weight: 600;
+            color: var(--alert-color);
+        }
+
+        .intro-box {
+            background-color: #fef9e7;
+            border-left: 4px solid #f1c40f;
+            padding: 15px;
+            margin-bottom: 30px;
+            font-size: 0.95em;
+            color: #555;
+            border-radius: 4px;
+        }
+
+        /* স্টেপ সেকশন */
+        .step-card {
+            margin-bottom: 25px;
+            background: #fff;
+            padding: 20px;
+            border: 1px solid #eee;
+            border-radius: 6px;
+            position: relative;
+        }
+
+        .step-number {
+            position: absolute;
+            top: -12px;
+            left: 20px;
+            background: var(--primary-color);
+            color: white;
+            padding: 2px 10px;
+            font-size: 0.8em;
+            font-weight: bold;
+            border-radius: 4px;
+            text-transform: uppercase;
+        }
+
+        .step-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            margin-top: 5px;
+        }
+
+        .step-title {
+            font-size: 1.3em;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .time-tag {
+            margin-left: auto;
+            font-size: 0.8em;
+            background: var(--light-gray);
+            padding: 2px 8px;
+            border-radius: 10px;
+            color: #555;
+        }
+
+        /* কন্টেন্ট পয়েন্ট */
+        .point {
+            margin-bottom: 8px;
+        }
+        
+        .label {
+            font-weight: 700;
+            color: var(--accent-color);
+            margin-right: 5px;
+        }
+
+        .label.action { color: var(--action-color); }
+        .label.hadith { color: #8e44ad; }
+        .label.alert { color: var(--alert-color); }
+
+        /* রুট কজ সেকশন */
+        .root-cause-section {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 6px;
+            border: 1px dashed #aaa;
+            margin-top: 30px;
+        }
+
+        .root-cause-title {
+            font-weight: 700;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            color: var(--primary-color);
+        }
+
+        .checkbox-group {
+            display: flex;
+            gap: 20px;
+            margin-top: 10px;
+        }
+
+        .cb-item {
+            display: flex;
+            align-items: center;
+            font-size: 0.95em;
+        }
+        
+        .square-box {
+            width: 16px;
+            height: 16px;
+            border: 2px solid #555;
+            margin-right: 8px;
+            display: inline-block;
+        }
+
+        /* ফুটার */
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--light-gray);
+        }
+
+        .quote {
+            font-size: 1.2em;
+            font-weight: 700;
+            color: var(--alert-color);
+            margin-bottom: 20px;
+            display: block;
+            font-style: italic;
+        }
+
+        .author-info h4 {
+            margin: 5px 0;
+            font-size: 1.1em;
+        }
+
+        .author-title {
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        .social-links {
+            margin-top: 15px;
+            font-weight: 600;
+        }
+
+        .social-links a {
+            color: var(--accent-color);
+            text-decoration: none;
+            margin: 0 5px;
+            border-bottom: 1px dotted var(--accent-color);
+        }
+
+        @media print {
+            body { background-color: #fff; padding: 0; }
+            .container { box-shadow: none; padding: 20px; width: 100%; border-top: none; }
+            .intro-box, .step-card, .root-cause-section {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .social-links a { color: var(--primary-color); border: none; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>The Spiritual Reboot Protocol <span class="icon-spin">🛑🔄</span></h1>
+        <h2>পাপের পর ঘুরে দাঁড়ানোর ৩ ধাপের ইমার্জেন্সি গাইড</h2>
+        <div style="font-size: 0.9em; color: #777;">(Don't Panic. Follow the Steps.)</div>
+    </header>
+
+    <div class="intro-box">
+        <strong>ইন্ট্রোডাকশন:</strong> পাপ হয়ে গেছে? প্যানিক করবেন না। আল্লাহ আপনাকে ফেরেশতা হিসেবে তৈরি করেননি, মানুষ হিসেবে করেছেন। এখন আপনার কাজ হলো হতাশ না হয়ে নিচের ৩টি স্টেপ ইমার্জেন্সি ভিত্তিতে ফলো করা।
+    </div>
+
+    <div class="step-card" style="border-left: 4px solid var(--alert-color);">
+        <div class="step-number" style="background: var(--alert-color);">Step 1</div>
+        <div class="step-header">
+            <div class="step-title">💧 ইমার্জেন্সি কুল-ডাউন</div>
+            <div class="time-tag">Time: 0-5 Mins</div>
+        </div>
+        <p style="margin-top:0; font-style: italic; color:#666;">পাপের আগুনের উত্তাপ কমানো।</p>
+        
+        <div class="point"><span class="label">Logic:</span>পাপ করার পর আপনার হার্ট রেট বেড়ে যায়, অস্থিরতা কাজ করে। শয়তান এই সুযোগে আপনাকে দিয়ে আরও ভুল করায়।</div>
+        <div class="point"><span class="label action">Action (Wudu):</span>কোনো চিন্তা না করে সোজা ওয়াশরুমে যান। ঠান্ডা পানি দিয়ে ওযু করুন।</div>
+        <div class="point"><span class="label hadith">Hadith:</span>"রাগ (ও পাপের উত্তেজনা) শয়তানের পক্ষ থেকে, আর শয়তান আগুন দিয়ে তৈরি। আগুন নেভাতে পানি লাগে।"</div>
+        <div class="point"><span class="label">Mindset:</span>পানির প্রতি ফোটার সাথে সাথে ভাবুন আপনার গুনাহগুলো ধুয়ে যাচ্ছে।</div>
+    </div>
+
+    <div class="step-card" style="border-left: 4px solid var(--accent-color);">
+        <div class="step-number" style="background: var(--accent-color);">Step 2</div>
+        <div class="step-header">
+            <div class="step-title">🤲 সালাতুত তওবা</div>
+            <div class="time-tag">Time: 5-15 Mins</div>
+        </div>
+        <p style="margin-top:0; font-style: italic; color:#666;">অ্যাডমিনের (আল্লাহ) কাছে রিপোর্ট করা।</p>
+
+        <div class="point"><span class="label">Logic:</span>সিস্টেমে ভাইরাস ঢুকলে যেমন আমরা অ্যান্টি-ভাইরাস রান করি, সালাতুত তওবা হলো সেই অ্যান্টি-ভাইরাস।</div>
+        <div class="point"><span class="label action">Action:</span>ওযু করার পর নিরিবিলি জায়গায় ২ রাকাত নফল নামাজ পড়ুন।</div>
+        <div style="background:#f4f6f7; padding:10px; border-radius:4px; margin:5px 0; font-size:0.9em;">
+            <em>নামাজ শেষে হাত তুলে নিজের ভাষায় বলুন: "ইয়া রব, আমি স্লিপ করেছি। আমি লজ্জিত। আমাকে ক্লিন করে দাও।"</em>
+        </div>
+        <div class="point"><span class="label hadith">Result:</span>হাদিস অনুযায়ী, এই ২ রাকাত পড়ার পর বান্দার গুনাহ মাফ হয়ে যাওয়া কনফার্ম (যদি সিনসিয়ারিটি থাকে)।</div>
+    </div>
+
+    <div class="step-card" style="border-left: 4px solid var(--action-color);">
+        <div class="step-number" style="background: var(--action-color);">Step 3</div>
+        <div class="step-header">
+            <div class="step-title">💾 ডাটা ওভাররাইট</div>
+            <div class="time-tag">Time: Within 24 Hours</div>
+        </div>
+        <p style="margin-top:0; font-style: italic; color:#666;">পাপের ফাইল রিপ্লেস করা।</p>
+
+        <div class="point"><span class="label">Logic:</span>রাসূল (সা.) বলেছেন, "তুমি পাপ করে ফেললে সাথে সাথে নেক কাজ করো, তা পাপকে খেয়ে ফেলবে।" (Overwrite)</div>
+        <div class="point"><span class="label action">Action:</span>নিচের যেকোনো একটি কাজ আজই করুন:
+            <ul style="margin: 5px 0 10px 20px; font-size: 0.95em;">
+                <li>১০ টাকা হলেও দান (Sadaqah) করুন।</li>
+                <li>রাস্তা থেকে কষ্টদায়ক কিছু সরিয়ে দিন।</li>
+                <li>কারো মুখে হাসি ফোটান।</li>
+            </ul>
+        </div>
+        <div class="point"><span class="label">Mindset:</span>শয়তান আপনাকে ১ গোল দিয়েছে, আপনি তাকে ২ গোল দিয়ে শোধ নিলেন।</div>
+    </div>
+
+    <div class="root-cause-section">
+        <div class="root-cause-title">🔍 রুট কজ অ্যানালাইসিস (Root Cause Analysis)</div>
+        <p style="margin:0 0 10px 0;">কেন ক্র্যাশ করলো? গাইড শেষে নিজেকে ১টি প্রশ্ন করুন: <strong>"কোন ট্রিগার (Trigger) আমাকে দিয়ে পাপটি করালো?"</strong></p>
+        <div class="checkbox-group">
+            <div class="cb-item"><span class="square-box"></span>একাকীত্ব?</div>
+            <div class="cb-item"><span class="square-box"></span>ফোন/ইন্টারনেট?</div>
+            <div class="cb-item"><span class="square-box"></span>বাজে বন্ধু?</div>
+        </div>
+        <p style="margin:10px 0 0 0; font-size:0.9em; color:#c0392b;">👉 আগামীকাল সেই ট্রিগারটি রিমুভ করুন।</p>
+    </div>
+
+    <footer>
+        <span class="quote">"পাপ আপনাকে জাহান্নামে নেয় না, পাপের পর 'তওবা না করা' আপনাকে জাহান্নামে নেয়।"</span>
+        <div class="author-info">
+            <h4>এহতেশামুল হক নাঈম</h4>
+            <div class="author-title">AI Engineer & Deen Mentor</div>
+            <div class="social-links">
+                <a href="https://www.facebook.com/naeemazhar2" target="_blank">Facebook</a> | 
+                <a href="https://www.youtube.com/@IHTISHAMUL" target="_blank">YouTube</a>
+            </div>
+        </div>
+    </footer>
+</div>
+
+</body>
+</html>
